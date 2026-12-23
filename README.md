@@ -1,4 +1,4 @@
-# Gemini Models: hands-on assessment
+# Gemini Models:
 
 See [architecture.md](architecture.md) and [the PDF report](docs/project_report.pdf).
 
