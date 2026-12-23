@@ -1,0 +1,13 @@
+{
+  "run_id": "aaf7baa6",
+  "task": "guard-budget",
+  "mode": "offline-simulated",
+  "events": [
+    {
+      "ts": 1798009097.134,
+      "event": "budget_rejected",
+      "projected": 2049,
+      "budget": 100
+    }
+  ]
+}

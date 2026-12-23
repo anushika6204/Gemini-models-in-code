@@ -1,0 +1,31 @@
+{
+  "run_id": "ce37f7d9",
+  "task": "guard-retry",
+  "mode": "offline-simulated",
+  "events": [
+    {
+      "ts": 1798009096.531,
+      "event": "retry",
+      "attempt": 1,
+      "wait_s": 0.2,
+      "error": "ServerError"
+    },
+    {
+      "ts": 1798009096.732,
+      "event": "retry",
+      "attempt": 2,
+      "wait_s": 0.4,
+      "error": "ServerError"
+    },
+    {
+      "ts": 1798009097.133,
+      "event": "model_call",
+      "model": "gemini-2.5-flash",
+      "attempt": 3,
+      "latency_ms": 0.3,
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 1
+    }
+  ]
+}

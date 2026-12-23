@@ -1,0 +1,28 @@
+$ python scripts/demo_guardrails.py
+
+--- step_limit ---
+[offline-simulated] model_call model=gemini-2.5-flash attempt=1 latency_ms=0.2 prompt_tokens=None output_tokens=None total_tokens=24
+[offline-simulated] tool_call hop=1 name=word_count args={'text': 'a'} result={'count': 1}
+[offline-simulated] model_call model=gemini-2.5-flash attempt=1 latency_ms=0.1 prompt_tokens=None output_tokens=None total_tokens=56
+[offline-simulated] tool_call hop=2 name=word_count args={'text': 'a'} result={'count': 1}
+[offline-simulated] step_limit message=hop limit reached max_hops=2
+
+--- timeout ---
+[offline-simulated] timeout attempt=1 limit_s=0.2
+[offline-simulated] call_failed attempt=1 error=CallTimeout detail=no response within 0.2s
+handled CallTimeout: no response within 0.2s
+
+--- retry ---
+[offline-simulated] retry attempt=1 wait_s=0.2 error=ServerError
+[offline-simulated] retry attempt=2 wait_s=0.4 error=ServerError
+[offline-simulated] model_call model=gemini-2.5-flash attempt=3 latency_ms=0.3 prompt_tokens=None output_tokens=None total_tokens=1
+
+--- budget ---
+[offline-simulated] budget_rejected projected=2049 budget=100
+handled BudgetExceeded: projected 2049 tokens > budget 100
+
+--- validation ---
+[offline-simulated] model_call model=gemini-2.5-flash attempt=1 latency_ms=0.1 prompt_tokens=None output_tokens=None total_tokens=41
+[offline-simulated] quarantined file=guard-validation-ea6cfbb3.json reason=category: Field required; priority: Input should be less than or equal to 5; summary: Field required; needs_human: Field required
+handled InvalidOutput: schema validation failed: category: Field required; priority: Input should be less than or equal to 5; summary: Field required; needs_human: Field required
+exit code: 0

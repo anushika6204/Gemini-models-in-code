@@ -1,0 +1,17 @@
+{
+  "run_id": "a6e78914",
+  "task": "task1",
+  "mode": "offline-simulated",
+  "events": [
+    {
+      "ts": 1798009090.432,
+      "event": "model_call",
+      "model": "gemini-2.5-flash",
+      "attempt": 1,
+      "latency_ms": 0.3,
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 14
+    }
+  ]
+}

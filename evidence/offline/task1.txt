@@ -1,0 +1,5 @@
+$ python -m src.main task1 --offline
+[offline-simulated] model_call model=gemini-2.5-flash attempt=1 latency_ms=0.3 prompt_tokens=None output_tokens=None total_tokens=14
+RESULT: "A large language model predicts text from patterns learned from large amounts of data."
+trace: traces/task1-offline-simulated-a6e78914.json
+exit code: 0

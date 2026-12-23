@@ -1,0 +1,21 @@
+$ python -m src.main task4 --offline
+[offline-simulated] model_call model=gemini-2.5-flash attempt=1 latency_ms=0.3 prompt_tokens=None output_tokens=None total_tokens=1530
+[offline-simulated] validated schema=Receipt
+RESULT: {
+  "merchant": "Sample Cafe",
+  "date": "2026-01-15",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Coffee",
+      "amount": 3.5
+    },
+    {
+      "name": "Bagel",
+      "amount": 2.25
+    }
+  ],
+  "total": 5.75
+}
+trace: traces/task4-offline-simulated-3c3d513f.json
+exit code: 0

@@ -1,0 +1,14 @@
+$ python scripts/metrics.py
+task              | mode              |    calls |    tools |  retries |   avg ms |   tokens | cost USD
+agent             | offline-simulated |        4 |        2 |        0 |      0.1 |      233 |      n/a
+guard-budget      | offline-simulated |        0 |        0 |        0 |      0.0 |        0 |      n/a
+guard-retry       | offline-simulated |        1 |        0 |        2 |      0.3 |        1 |      n/a
+guard-step_limit  | offline-simulated |        2 |        2 |        0 |      0.2 |       80 |      n/a
+guard-timeout     | offline-simulated |        0 |        0 |        0 |      0.0 |        0 |      n/a
+guard-validation  | offline-simulated |        1 |        0 |        0 |      0.1 |       41 |      n/a
+task1             | offline-simulated |        1 |        0 |        0 |      0.3 |       14 |      n/a
+task2             | offline-simulated |        3 |        2 |        0 |      0.2 |      181 |      n/a
+task3             | offline-simulated |        1 |        0 |        0 |      0.4 |       41 |      n/a
+task4             | offline-simulated |        1 |        0 |        0 |      0.3 |     1530 |      n/a
+task5             | offline-simulated |        1 |        0 |        0 |      0.3 |       21 |      n/a
+exit code: 0

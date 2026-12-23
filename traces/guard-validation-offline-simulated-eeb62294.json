@@ -1,0 +1,23 @@
+{
+  "run_id": "eeb62294",
+  "task": "guard-validation",
+  "mode": "offline-simulated",
+  "events": [
+    {
+      "ts": 1798009097.135,
+      "event": "model_call",
+      "model": "gemini-2.5-flash",
+      "attempt": 1,
+      "latency_ms": 0.1,
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 41
+    },
+    {
+      "ts": 1798009097.136,
+      "event": "quarantined",
+      "file": "guard-validation-ea6cfbb3.json",
+      "reason": "category: Field required; priority: Input should be less than or equal to 5; summary: Field required; needs_human: Field required"
+    }
+  ]
+}

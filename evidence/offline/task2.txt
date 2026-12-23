@@ -1,0 +1,9 @@
+$ python -m src.main task2 --offline
+[offline-simulated] model_call model=gemini-2.5-flash attempt=1 latency_ms=0.3 prompt_tokens=None output_tokens=None total_tokens=24
+[offline-simulated] tool_call hop=1 name=word_count args={'text': 'the quick brown fox jumps'} result={'count': 5}
+[offline-simulated] model_call model=gemini-2.5-flash attempt=1 latency_ms=0.2 prompt_tokens=None output_tokens=None total_tokens=62
+[offline-simulated] tool_call hop=2 name=multiply args={'a': 5, 'b': 12} result={'product': 60.0}
+[offline-simulated] model_call model=gemini-2.5-flash attempt=1 latency_ms=0.2 prompt_tokens=None output_tokens=None total_tokens=95
+RESULT: "The text has 5 words, and 5 x 12 = 60."
+trace: traces/task2-offline-simulated-6c4c5bb8.json
+exit code: 0

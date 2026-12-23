@@ -1,0 +1,62 @@
+{
+  "run_id": "6c4c5bb8",
+  "task": "task2",
+  "mode": "offline-simulated",
+  "events": [
+    {
+      "ts": 1798009091.15,
+      "event": "model_call",
+      "model": "gemini-2.5-flash",
+      "attempt": 1,
+      "latency_ms": 0.3,
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 24
+    },
+    {
+      "ts": 1798009091.15,
+      "event": "tool_call",
+      "hop": 1,
+      "name": "word_count",
+      "args": {
+        "text": "the quick brown fox jumps"
+      },
+      "result": {
+        "count": 5
+      }
+    },
+    {
+      "ts": 1798009091.154,
+      "event": "model_call",
+      "model": "gemini-2.5-flash",
+      "attempt": 1,
+      "latency_ms": 0.2,
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 62
+    },
+    {
+      "ts": 1798009091.154,
+      "event": "tool_call",
+      "hop": 2,
+      "name": "multiply",
+      "args": {
+        "a": 5,
+        "b": 12
+      },
+      "result": {
+        "product": 60.0
+      }
+    },
+    {
+      "ts": 1798009091.155,
+      "event": "model_call",
+      "model": "gemini-2.5-flash",
+      "attempt": 1,
+      "latency_ms": 0.2,
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 95
+    }
+  ]
+}

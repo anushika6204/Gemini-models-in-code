@@ -1,0 +1,15 @@
+$ python -m src.main agent --offline
+[offline-simulated] model_call model=gemini-2.5-flash attempt=1 latency_ms=0.2 prompt_tokens=None output_tokens=None total_tokens=52
+[offline-simulated] validated schema=Plan
+[offline-simulated] agent_decision action=use_tools
+[offline-simulated] model_call model=gemini-2.5-flash attempt=1 latency_ms=0.1 prompt_tokens=None output_tokens=None total_tokens=24
+[offline-simulated] tool_call hop=1 name=word_count args={'text': 'the quick brown fox jumps'} result={'count': 5}
+[offline-simulated] model_call model=gemini-2.5-flash attempt=1 latency_ms=0.1 prompt_tokens=None output_tokens=None total_tokens=62
+[offline-simulated] tool_call hop=2 name=multiply args={'a': 5, 'b': 12} result={'product': 60.0}
+[offline-simulated] model_call model=gemini-2.5-flash attempt=1 latency_ms=0.1 prompt_tokens=None output_tokens=None total_tokens=95
+RESULT: {
+  "action": "use_tools",
+  "outcome": "The text has 5 words, and 5 x 12 = 60."
+}
+trace: traces/agent-offline-simulated-fdf55ea1.json
+exit code: 0

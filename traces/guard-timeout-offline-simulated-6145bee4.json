@@ -1,0 +1,20 @@
+{
+  "run_id": "6145bee4",
+  "task": "guard-timeout",
+  "mode": "offline-simulated",
+  "events": [
+    {
+      "ts": 1798009096.53,
+      "event": "timeout",
+      "attempt": 1,
+      "limit_s": 0.2
+    },
+    {
+      "ts": 1798009096.53,
+      "event": "call_failed",
+      "attempt": 1,
+      "error": "CallTimeout",
+      "detail": "no response within 0.2s"
+    }
+  ]
+}

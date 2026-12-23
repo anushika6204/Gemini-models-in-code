@@ -1,0 +1,82 @@
+{
+  "run_id": "fdf55ea1",
+  "task": "agent",
+  "mode": "offline-simulated",
+  "events": [
+    {
+      "ts": 1798009094.682,
+      "event": "model_call",
+      "model": "gemini-2.5-flash",
+      "attempt": 1,
+      "latency_ms": 0.2,
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 52
+    },
+    {
+      "ts": 1798009094.682,
+      "event": "validated",
+      "schema": "Plan"
+    },
+    {
+      "ts": 1798009094.682,
+      "event": "agent_decision",
+      "action": "use_tools"
+    },
+    {
+      "ts": 1798009094.69,
+      "event": "model_call",
+      "model": "gemini-2.5-flash",
+      "attempt": 1,
+      "latency_ms": 0.1,
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 24
+    },
+    {
+      "ts": 1798009094.691,
+      "event": "tool_call",
+      "hop": 1,
+      "name": "word_count",
+      "args": {
+        "text": "the quick brown fox jumps"
+      },
+      "result": {
+        "count": 5
+      }
+    },
+    {
+      "ts": 1798009094.693,
+      "event": "model_call",
+      "model": "gemini-2.5-flash",
+      "attempt": 1,
+      "latency_ms": 0.1,
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 62
+    },
+    {
+      "ts": 1798009094.693,
+      "event": "tool_call",
+      "hop": 2,
+      "name": "multiply",
+      "args": {
+        "a": 5,
+        "b": 12
+      },
+      "result": {
+        "product": 60.0
+      }
+    },
+    {
+      "ts": 1798009094.694,
+      "event": "model_call",
+      "model": "gemini-2.5-flash",
+      "attempt": 1,
+      "latency_ms": 0.1,
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 95
+    }
+  ]
+}

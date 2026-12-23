@@ -1,0 +1,10 @@
+$ python -m src.main task5 --offline
+[offline-simulated] model_call model=gemini-2.5-flash attempt=1 latency_ms=0.3 prompt_tokens=None output_tokens=None total_tokens=21
+[offline-simulated] safety_blocked reason=prompt blocked: SAFETY
+RESULT: {
+  "blocked": true,
+  "message": "This request was blocked by the safety filter. Please rephrase it.",
+  "reason": "prompt blocked: SAFETY"
+}
+trace: traces/task5-offline-simulated-41330437.json
+exit code: 0
